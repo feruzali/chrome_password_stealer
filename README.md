@@ -1,3 +1,11 @@
+# Historical sample for defensive review
+
+This repository contains a historical browser credential-theft sample. Treat the files as untrusted. Keep examination to static review in an authorized environment. Keep real browser profiles, saved passwords, and other user data out of review materials.
+
+Record only the defensive observations needed for the review, such as the type of data at risk and the controls that apply.
+
+---
+
 # Chrome Password Stealer
 ## This repository does not promote or encourage any illegal activities! The content in this document is provided for educational purposes and to create awareness only!
 
